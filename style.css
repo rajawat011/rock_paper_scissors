@@ -1,0 +1,62 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+/* A container for the buttons to manage their layout */
+body > div:first-of-type {
+    margin-bottom: 2rem;
+}
+
+button {
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 1rem 2rem;
+  margin: 0 0.5rem; /* Adds space between the buttons */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #fff;
+  color: #1877f2;
+  border: 1px solid #ddd;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-color: #1877f2;
+}
+
+button:active {
+  transform: translateY(0);
+  background-color: #f0f2f5;
+  box-shadow: none;
+}
+
+button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(24, 119, 242, 0.4);
+}
+
+#result:not(:empty),
+#score:not(:empty) {
+  font-size: 1.5rem;
+  font-weight: 200;
+  color: #1c1e21;
+  margin-top: .5rem;
+  padding: 1rem;
+  min-height: 2.5rem; /* Prevents the layout from shifting when text appears */
+  text-align: center;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
